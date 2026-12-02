@@ -90,3 +90,14 @@ static/uploads/cv*.tex
 static/uploads/cv*.pdf
 
 CANDIDATURES*.md
+
+# ============================================================================
+# Private / local-only material (never pushed: the repo is public)
+# ============================================================================
+
+# Cover letters contain personal data and application details.
+# NOTE: files already tracked must be untracked manually with `git rm --cached`.
+cv/cover-letters/
+
+# Draft specs and image prompts live in the Obsidian vault, never in the repo
+*.spec

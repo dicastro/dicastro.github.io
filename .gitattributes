@@ -1,0 +1,18 @@
+# Normalize all text files to LF, regardless of OS or git config
+* text=auto eol=lf
+
+# Windows scripts are also kept as LF (PowerShell handles LF fine)
+*.ps1 text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
