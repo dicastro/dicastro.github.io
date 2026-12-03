@@ -10,8 +10,8 @@ tags:
   - Confidentialité
 ---
 
-> [!NOTE]
-> Encore en développement
+> [!IMPORTANT]
+> Ce projet est terminé et ne reçoit plus de mises à jour. Bien que l'architecture proposée soit fonctionnelle (j'ai bien fait tourner le MiniPC principal avec tous les services ; celui des sauvegardes est resté en suspens), j'ai décidé de migrer mon infrastructure vers un QNAP TS-264 et vers Home Assistant sur un Raspberry Pi 5 avec mon propre [dépôt d'applications]({{< ref "home-assistant-apps-repository" >}}), afin de privilégier la facilité de maintenance et la stabilité à long terme. Vous pouvez lire les raisons détaillées dans les articles du blog liés ci-dessous.
 
 Homelab est mon infrastructure personnelle de serveurs, utilisée pour gérer des services auto-hébergés, automatiser les déploiements et garantir la confidentialité de mes données. Il est né de mon expérience avec un NAS QNAP, devenu limité en ressources et en vitesse, ainsi que de mon intérêt croissant pour réduire ma dépendance aux services des grandes entreprises technologiques.
 
