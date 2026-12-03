@@ -1,5 +1,5 @@
 ---
-title: 'Projectos'
+title: 'Proyectos'
 description: |
   Portfolio de Diego Castro Viadero: Proyectos de ingeniería centrados en la resolución de problemas reales, la automatización y la soberanía tecnológica. Soluciones que integran software, hardware y diseño funcional.
 date: 2025-11-24
