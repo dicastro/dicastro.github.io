@@ -19,6 +19,7 @@ sections:
       title: Featured Projects
       text: |
         I see technology as a tool to gain autonomy and solve specific needs. Here I collect systems I have designed and deployed: from my privacy-based personal infrastructure to computer vision applications and reactive architectures. These are not just proofs of concept; they are functional solutions that reflect my engineering approach.
+      count: 0  # show all projects (the default is 5)
       filters:
         folders:
           - projects

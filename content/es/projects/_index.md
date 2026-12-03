@@ -19,6 +19,7 @@ sections:
       title: Proyectos destacables
       text: |
         Entiendo la tecnología como una herramienta para ganar autonomía y resolver necesidades concretas. Aquí recojo sistemas que he diseñado y desplegado: desde mi infraestructura personal basada en la privacidad, hasta aplicaciones de visión artificial y arquitecturas reactivas. No son solo pruebas de concepto, son soluciones funcionales que reflejan mi forma de abordar la ingeniería.
+      count: 0  # show all projects (the default is 5)
       filters:
         folders:
           - projects

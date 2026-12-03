@@ -19,6 +19,7 @@ sections:
       title: Projets remarquables
       text: |
         Je vois la technologie comme un outil pour gagner en autonomie et répondre à des besoins concrets. Je rassemble ici les systèmes que j'ai conçus et déployés : de mon infrastructure personnelle axée sur la confidentialité aux applications de vision par ordinateur et architectures réactives. Ce ne sont pas de simples preuves de concept, mais des solutions fonctionnelles qui reflètent mon approche de l'ingénierie.
+      count: 0  # show all projects (the default is 5)
       filters:
         folders:
           - projects
