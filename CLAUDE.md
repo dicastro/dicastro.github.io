@@ -37,6 +37,9 @@ Never read or touch anything else in `C:\work\zettelkasten\`. Notes are written 
 ```
 <vault>/
   backlog/                   ideas for the site, tooling, scripts, add-ons, agents (one note per idea)
+    ideas/                   anything, no commitment
+    in-progress/             being worked on
+    archive/                 finished or discarded, with its date
   career/
     facts/professional/      one note per job, client project, achievement (status: confirmed | pending)
     facts/personal/          personality, motivations, interests, things the user is OK to share
@@ -72,7 +75,8 @@ Never read or touch anything else in `C:\work\zettelkasten\`. Notes are written 
 ### Other vault rules
 
 - **Avoid sync conflicts.** Prefer creating or appending over rewriting notes the user may be editing. Never delete a user-written note without asking.
-- **Ideas.** Ideas for posts and projects go to `content/inbox/`. Every other idea (site features, scripts, add-ons, CV structure, agent improvements) goes to `backlog/` as one note, using `templates/backlog-item.md`. When the user mentions an idea in passing, offer to note it.
+- **Ideas.** Ideas for posts and projects go to `content/inbox/`. Every other idea (site features, scripts, add-ons, CV structure, agent improvements) goes to `backlog/ideas/` as one note, using `templates/backlog-item.md`. When the user mentions an idea in passing, offer to note it.
+- **Backlog.** The folder is the state: `backlog/ideas/` (anything, no commitment), `backlog/in-progress/`, `backlog/archive/` (finished or discarded). When an item changes state, move its note. When archiving it, add `finished: YYYY-MM-DD` or `discarded: YYYY-MM-DD` to the front matter.
 - **Agent and skill definitions describe capabilities, not specific tasks.** Concrete initiatives (a feature, a review, an experiment) live as backlog or inbox notes. When an item is picked up, decide with the user which agent or skill fits it best, and record it in the note's `owner` field at that moment, not before.
 
 ## Content pipeline (posts and projects)

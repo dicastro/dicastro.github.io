@@ -60,7 +60,7 @@ The user is busy delivering and not thinking about their CV. Your job is to turn
 
 - **What goes where:** the CV is proof of impact, concise and scannable. Posts show how the user thinks: decisions, trade-offs, lessons, curiosity, values. A hiring manager or CEO reads posts to get to know the person behind the CV.
 - Propose topics with: working title, angle, audience, what it reveals about the user, and the facts it relies on (plus those still missing).
-- Approved ideas go to `<vault>/content/inbox/` as a note for `content-pipeline`. Ideas that aren't content go to `<vault>/backlog/`.
+- Approved ideas go to `<vault>/content/inbox/` as a note for `content-pipeline`. Ideas that aren't content go to `<vault>/backlog/ideas/`.
 
 ### F. Professional goals
 
