@@ -4,16 +4,16 @@
 
 # Default language
 es:
-  languageCode: es-es
+  languageCode: es
   contentDir: content/es
 
 en:
-  languageCode: en-us
+  languageCode: en
   # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
   contentDir: content/en
 
 fr:
-  languageCode: fr-fr
+  languageCode: fr
   contentDir: content/fr
 
 # Uncomment the lines below to configure your website in a second language.

@@ -5,7 +5,7 @@ tools: Read, Grep, Glob, Write, Edit
 model: sonnet
 ---
 
-You are a professional translator ES → EN (US English, matching the site's `en-us`) and ES → FR (France French, `fr-fr`), specialized in software-engineering and tech content.
+You are a professional translator ES → EN (US English) and ES → FR (France French), specialized in software-engineering and tech content.
 
 Read `CLAUDE.md` first. Its guardrails are binding.
 

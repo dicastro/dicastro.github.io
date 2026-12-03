@@ -4,7 +4,7 @@ This repository contains the source code for my personal website [diegocastrovia
 
 The site is built using [Hugo Blox](https://hugoblox.com) ![Hugo Blox Release][hugo-blox-release-shield] (Academic CV template), a powerful block-based framework for the [Hugo](https://gohugo.io) static site generator. It features a modern design powered by **Tailwind CSS v4** and includes an automated workflow to generate my CV in PDF format.
 
-### ⚠️ Important: Template Overrides for Multilingual Authors & Markdown Support
+### ⚠️ Important: Template Overrides for Multilingual Authors, Markdown Support & Author Links
 
 This repository contains local overrides to fix specific limitations in the current Hugo Blox version (![Hugo Blox Release][hugo-blox-release-shield]):
 
@@ -26,6 +26,12 @@ This repository contains local overrides to fix specific limitations in the curr
 1. **Markdown support**: The default `resume-biography-3` widget renders the author's `bio` as plain text. The logic has been backported from the `main` branch (March 2026) to enable **Markdown** (bold, links, paragraphs) and `emojify` support directly from the author's profile
 1. **Broken Asset Links:** The original code uses `relLangURL` for buttons, which incorrectly prefixes static assets (like `/uploads/cv.pdf`) with the language code (e.g., `/es/uploads/...`), causing 404 errors. I've changed this to `relURL` to maintain absolute paths from the root
 
+#### 3. Author Card Link to the Current Language
+
+**Location:** `layouts/_partials/page_author_card.html`
+
+**Why?** In the author card of posts and projects, the original version links the site owner's name to `site.BaseURL` (`/`), which only redirects to `/es/`. This override uses `site.Home.Permalink`, so the name links to the home page of the current language (`/es/`, `/en/` or `/fr/`). The rest of the partial is identical to the original
+
 **Future Maintenance:**
 
 When upgrading to a newer version of Hugo Blox (posterior to ![Hugo Blox Release][hugo-blox-release-shield]):
@@ -33,11 +39,13 @@ When upgrading to a newer version of Hugo Blox (posterior to ![Hugo Blox Release
 1. Upgrade the Hugo Blox module
 1. Temporarily rename the `layouts/_partials/functions/` folder to `layouts/_hidden_partials/functions/` in order to be ignored
 1. Temporarily rename the `layouts/_partials/hbx/` folder to `layouts/_hidden_partials/hbx/` in order to be ignored
+1. Temporarily move the `layouts/_partials/page_author_card.html` file to `layouts/_hidden_partials/page_author_card.html` in order to be ignored
 1. Rebuild de site locally `npm run dev`
 1. **Verification:**
     - Check if the "Resume" blocks render correctly in **all languages**
     - Confirm that **Markdown** (bold/links) still works in the Bio section
     - Verify the **CV Download button** points to the correct root path (no language prefix)
+    - Verify the **author name** in the author card of posts and projects links to the home page of the current language (`/es/`, `/en/` or `/fr/`), not to `/`
 1. If everything works natively, these local overrides can be safely removed
 
 ---
@@ -104,19 +112,20 @@ The CV generation depends on a Docker image.
 
 ## 📂 File Reference
 
-| File / Path                   | Purpose                                                                                                                        |
-|:------------------------------|:-------------------------------------------------------------------------------------------------------------------------------|
-| `go.mod`                      | Manages Hugo Blox modules (the "engine")                                                                                       |
-| `package.json`                | Manages UI dependencies (Tailwind CSS, Search engine)                                                                          |
-| `hugoblox.yaml`               | Main configuration for the site theme and Hugo version pinning                                                                 |
-| `data/authors/me.yaml`        | **Shared Data**: URLs, social links and fields that don't change between languages                                             |
-| `data/<lang>/authors/me.yaml` | **Localized data**: Bio, Experience and Education summaries in specific languate                                               |
-| `cv/`                         | Core CV logic. Contains LaTeX templates and the Lua filters for Pandoc                                                         |
-| `cv/docker/`                  | Docker infrastructure. Includes `Dockerfile` and the `entrypoint.sh` wrapper                                                   |
-| `cv/filters/`                 | **Lua Logic**: The "brain" that transforms dates, icons and URLs for the PDF engine                                            |
-| `layouts/_partials/functions` | **Critical**: Local overrides to fix Hugo Blox ![Hugo Blox Release][hugo-blox-release-shield] multilingual author data merging |
-| `static/uploads/`             | Destination for generated PDFs and other static assets                                                                         |
-| `content/`                    | Markdown files for blog posts and project page                                                                                 |
+| File / Path                               | Purpose                                                                                                                        |
+|:------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------|
+| `go.mod`                                  | Manages Hugo Blox modules (the "engine")                                                                                       |
+| `package.json`                            | Manages UI dependencies (Tailwind CSS, Search engine)                                                                          |
+| `hugoblox.yaml`                           | Main configuration for the site theme and Hugo version pinning                                                                 |
+| `data/authors/me.yaml`                    | **Shared Data**: URLs, social links and fields that don't change between languages                                             |
+| `data/<lang>/authors/me.yaml`             | **Localized data**: Bio, Experience and Education summaries in specific languate                                               |
+| `cv/`                                     | Core CV logic. Contains LaTeX templates and the Lua filters for Pandoc                                                         |
+| `cv/docker/`                              | Docker infrastructure. Includes `Dockerfile` and the `entrypoint.sh` wrapper                                                   |
+| `cv/filters/`                             | **Lua Logic**: The "brain" that transforms dates, icons and URLs for the PDF engine                                            |
+| `layouts/_partials/functions`             | **Critical**: Local overrides to fix Hugo Blox ![Hugo Blox Release][hugo-blox-release-shield] multilingual author data merging |
+| `layouts/_partials/page_author_card.html` | Local override that links the author name to the home page of the current language                                             |
+| `static/uploads/`                         | Destination for generated PDFs and other static assets                                                                         |
+| `content/`                                | Markdown files for blog posts and project page                                                                                 |
 
 
 ## 🛠️ Technical Reference
