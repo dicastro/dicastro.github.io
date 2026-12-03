@@ -4,11 +4,10 @@ summary: |
   My central digital identity node: a multilingual platform automated with Hugo Blox, Docker, and Pandoc to manage my career and projects independently.
 date: 2019-12-15
 tags:
+  - Software Development
   - Hugo Blox
-  - CI/CD
   - Docker
-  - Data Sovereignty
-  - Automation
+  - GitHub Actions
 ---
 
 This site is my central node for digital identity and data sovereignty. Built with [Hugo Blox](https://hugoblox.com), it stems from the need to own my professional space without relying on third-party platforms.

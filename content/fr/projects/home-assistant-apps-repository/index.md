@@ -4,7 +4,9 @@ title: Home Assistant Applications Repository
 summary: Dépôt personnalisé d'applications pour Home Assistant OS, optimisé pour la persistance des données, l'automatisation des mises à jour et le découplage technique
 date: 2026-03-01
 tags:
+  - Domotique
   - Home Assistant
+  - GitHub Actions
 ---
 
 Ce projet est un **Custom Repository** conçu spécifiquement pour l'écosystème **Home Assistant**. Son objectif est de centraliser et de faciliter le déploiement de services essentiels qui ne sont disponibles ni dans les dépôts officiels ni dans les dépôts communautaires.

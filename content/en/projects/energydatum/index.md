@@ -3,10 +3,8 @@ title: EnergyDatum
 summary: Analysis and comparison of electricity costs based on actual consumption
 date: 2022-05-26
 tags:
+  - Data and AI
   - Python
-  - PySpark
-  - HTML
-  - Plotly
 ---
 
 EnergyDatum is a web application designed to analyze, calculate, and compare the real cost of electricity in a household using historical consumption data. The system starts from the CSV file provided by the electricity distributor (with hourly smart meter readings) and combines it with hourly regulated market prices published by [Red Eléctrica de España](https://api.esios.ree.es).

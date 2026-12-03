@@ -4,10 +4,11 @@ title: HomeLab
 summary: Infrastructure personnelle pour la gestion des données, des services et de la vie privée
 date: 2025-03-07
 tags:
+  - Homelab
+  - Confidentialité
   - Proxmox
   - Docker
   - Ansible
-  - Confidentialité
 ---
 
 > [!IMPORTANT]

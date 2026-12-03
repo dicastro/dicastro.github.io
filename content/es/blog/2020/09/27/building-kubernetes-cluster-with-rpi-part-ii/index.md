@@ -4,13 +4,11 @@ title: Monto un cluster Kubernetes con Raspberry Pi (parte II)
 summary: Segunda parte de una serie donde explico cómo he montado un cluster de Kubernetes utilizando Raspberry Pi. En esta entrega describo qué sistema operativo instalar en los nodos y cómo instalar Docker en ellos.
 date: 2020-09-27
 tags:
-  - kubernetes
-  - cluster
-  - raspberry
-  - docker
-  - ubuntu
-  - ansible
-  - cloud-init
+  - Homelab
+  - Kubernetes
+  - Raspberry Pi
+  - Ansible
+  - Docker
 ---
 
 > [!WARNING]

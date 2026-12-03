@@ -5,11 +5,10 @@ summary: |
   Mon nœud central d'identité numérique : une plateforme multilingue automatisée avec Hugo Blox, Docker et Pandoc pour gérer mon parcours et mes projets en toute indépendance.
 date: 2019-12-15
 tags:
+  - Développement logiciel
   - Hugo Blox
-  - CI/CD
   - Docker
-  - Data Sovereignty
-  - Automation
+  - GitHub Actions
 ---
 
 Ce site est mon nœud central d'identité numérique et de souveraineté des données. Construit avec [Hugo Blox](https://hugoblox.com), il est né du besoin de posséder mon propre espace professionnel sans dépendre de plateformes tierces.

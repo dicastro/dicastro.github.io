@@ -11,9 +11,8 @@ links:
   - type: video
     url: https://youtu.be/pXQZSrGgzFQ
 tags:
-  - Data Science
-  - Deep Learning
-  - YOLO
+  - Données et IA
+  - Python
 ---
 
 Ce projet a été réalisé comme **travail de fin de master en Data Science & Big Data** à l'[U-TAD](https://www.u-tad.com).

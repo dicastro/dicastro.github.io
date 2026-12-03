@@ -4,12 +4,9 @@ title: Cómo automaticé los fichajes de mi empresa
 summary: En este post explicaré el proyecto que he desarrollado para automatizar los fichajes de mi empresa
 date: 2020-01-31
 tags:
-  - timehammer
-  - chatbot
-  - telegram
-  - java
-  - kubernetes
-  - quarkus
+  - Desarrollo de software
+  - Java
+  - Quarkus
 ---
 
 ## Contexto

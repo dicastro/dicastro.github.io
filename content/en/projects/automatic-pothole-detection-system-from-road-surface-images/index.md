@@ -10,9 +10,8 @@ links:
   - type: video
     url: https://youtu.be/pXQZSrGgzFQ
 tags:
-  - Data Science
-  - Deep Learning
-  - YOLO
+  - Data and AI
+  - Python
 ---
 
 This project was completed as the **master’s thesis for the Data Science & Big Data program** at [U-TAD](https://www.u-tad.com).

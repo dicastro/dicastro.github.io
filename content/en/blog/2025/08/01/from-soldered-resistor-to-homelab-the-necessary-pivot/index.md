@@ -4,10 +4,9 @@ title: "From a Soldered Resistor to a Homelab: The End of an Era and a Change of
 summary: "The story of a decade of learning about privacy and self-hosting: from the patched hardware of a QNAP to the ambition of a virtualized Homelab with Proxmox."
 date: 2025-08-01
 tags:
-  - homelab
-  - QNAP
+  - Homelab
   - Privacy
-  - self-hosting
+  - QNAP
   - Proxmox
 ---
 

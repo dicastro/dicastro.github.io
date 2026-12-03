@@ -4,10 +4,9 @@ title: Monto un cluster Kubernetes con Raspberry Pi (parte III)
 summary: Tercera parte de una serie donde explico cómo he montado un cluster de Kubernetes utilizando Raspberry Pi. En esta tercera entrega explico cómo instalar kubernetes con k3s.
 date: 2020-10-14
 tags:
-  - kubernetes
-  - cluster
-  - raspberry
-  - k3s
+  - Homelab
+  - Kubernetes
+  - Raspberry Pi
 ---
 
 > [!WARNING]

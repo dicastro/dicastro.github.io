@@ -4,11 +4,8 @@ title: "Guía Maestra: Configuración técnica y flujo de datos en mi QNAP TS-26
 summary: "Documentación exhaustiva sobre la capa de almacenamiento, seguridad perimetral invisible y estrategia de backup 3-2-1 para una infraestructura persistente."
 date: 2026-04-07
 tags:
+  - Homelab
   - QNAP
-  - networking
-  - sysadmin
-  - backup
-  - security
 ---
 
 Este documento es una guía detallada de la configuración de mi nuevo **QNAP TS-264**. Tras una década con un TS-251, esta transición no es solo un cambio de hardware, sino una evolución hacia un sistema diseñado para la velocidad, la seguridad y la resiliencia. Escribo esto para "mi yo del futuro", asegurando que cada decisión técnica quede registrada y comprendida. Por qué volví a QNAP lo conté en [El coste del tiempo]({{< ref "the-cost-of-time-why-i-moved-back-to-qnap" >}}).

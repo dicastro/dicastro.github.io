@@ -16,6 +16,8 @@ defaultContentLanguage: es
 hasCJKLanguage: false
 defaultContentLanguageInSubdir: true
 removePathAccents: true
+# Capitalize only the first letter of automatic titles (e.g. "Desarrollo de software" in tags)
+titleCaseStyle: firstupper
 
 ############################
 ## PAGE OPTIONS

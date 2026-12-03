@@ -8,9 +8,9 @@ links:
   - type: slides
     url: es/slides/timehammer
 tags:
+  - Desarrollo de software
   - Java
   - Quarkus
-  - EDA
   - Kafka
   - Docker
 ---

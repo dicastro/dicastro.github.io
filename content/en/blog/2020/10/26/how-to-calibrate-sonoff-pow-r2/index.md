@@ -3,9 +3,8 @@ title: How to Calibrate a Sonoff Pow R2
 summary: In this post I explain how to calibrate a Sonoff Pow R2 so that its measurements are more accurate
 date: 2020-10-26
 tags:
-  - cluster
-  - sonoff
-  - esphome
+  - Home Automation
+  - ESPHome
 ---
 
 In [another post]({{< ref "building-kubernetes-cluster-with-rpi-part-iv" >}}#how-to-measure-power-consumption) I already explained how I measured the consumption of a Raspberry Pi cluster using a Sonoff Pow R2. It is important to calibrate this device before using it so that its measurements are as accurate as possible.

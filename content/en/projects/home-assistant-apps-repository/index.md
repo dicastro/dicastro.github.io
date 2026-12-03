@@ -4,7 +4,9 @@ title: Home Assistant Apps Repository
 summary: Custom app repository for Home Assistant OS, optimized for data persistence, automated updates and technical decoupling
 date: 2026-03-01
 tags:
+  - Home Automation
   - Home Assistant
+  - GitHub Actions
 ---
 
 This project is a **Custom Repository** designed specifically for the **Home Assistant** ecosystem. Its goal is to centralize and simplify the deployment of essential services that are not available in the official or community repositories.

@@ -6,9 +6,9 @@ links:
   - type: code
     url: https://github.com/kronostools/timehammer
 tags:
+  - Software Development
   - Java
   - Quarkus
-  - EDA
   - Kafka
   - Docker
 ---

@@ -4,9 +4,8 @@ title: Cómo calibrar un Sonoff Pow R2
 summary: En este post explico cómo calibrar un Sonoff Pow R2 para que sea más preciso en sus mediciones
 date: 2020-10-26
 tags:
-  - cluster
-  - sonoff
-  - esphome
+  - Domótica
+  - ESPHome
 ---
 
 En [otro post]({{< ref "building-kubernetes-cluster-with-rpi-part-iv" >}}#cómo-medir-el-consumo-eléctrico) ya expliqué cómo medía el consumo de un cluster de Raspberry Pi mediante el uso de un Sonoff Pow R2. Es importante calibrar este dispositivo antes de utilizarlo para que sus mediciones sean lo más precisas posibles.

@@ -4,11 +4,11 @@ title: Montage d'un cluster Kubernetes avec Raspberry Pi (partie IV)
 summary: Quatrième partie d'une série où j'explique comment j'ai monté un cluster Kubernetes en utilisant des Raspberry Pi. Dans cet article, j’explique le mécanisme que j’utilise pour mesurer la consommation électrique du cluster.
 date: 2020-10-22
 tags:
-  - cluster
-  - raspberry
-  - home assistant
-  - esphome
-  - sonoff
+  - Homelab
+  - Kubernetes
+  - Raspberry Pi
+  - ESPHome
+  - Home Assistant
 ---
 
 > [!WARNING]

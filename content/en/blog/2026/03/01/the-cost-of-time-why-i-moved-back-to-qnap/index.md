@@ -4,11 +4,9 @@ title: "The Cost of Time: Why I Decided to Shut Down My Homelab and Go Back to Q
 summary: "A technical and personal reflection on moving from a complex virtualized infrastructure to a balanced system built on efficiency and simplicity."
 date: 2026-03-01
 tags:
+  - Homelab
   - QNAP
-  - productivity
   - Home Assistant
-  - self-hosting
-  - homelab
 ---
 
 ## The "failure" that was a technical success

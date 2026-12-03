@@ -3,9 +3,9 @@ title: Building a Kubernetes Cluster with Raspberry Pi (Part I)
 summary: First part of a series where I explain how I built a Kubernetes cluster using Raspberry Pi. In this article I describe the hardware and physical infrastructure used.
 date: 2020-09-18
 tags:
-  - kubernetes
-  - cluster
-  - raspberry
+  - Homelab
+  - Kubernetes
+  - Raspberry Pi
 ---
 
 > [!WARNING]

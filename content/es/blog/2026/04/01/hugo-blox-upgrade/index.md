@@ -4,10 +4,9 @@ title: "Actualizar Hugo Blox a v0.11.0 en un sitio multilingüe"
 summary: "Crónica de la actualización de mi web de Hugo Blox v0.10.0 a v0.11.0: cambios rompedores, overrides para el multilingüe y cómo deshacerlos después."
 date: 2026-04-01
 tags:
+  - Desarrollo de software
   - Hugo Blox
-  - CI/CD
-  - Docker
-  - Automation
+  - GitHub Actions
 ---
 
 Este sitio tiene ya unos cuantos años: el primer post, un "Hola Mundo!", es del 14 de diciembre de 2019. Hoy funciona sobre Hugo y Hugo Blox, y a finales de marzo de 2026 (el 23 y el 24) tocó actualizarlo: de `blox-tailwind v0.10.0` a `blox v0.11.0`.

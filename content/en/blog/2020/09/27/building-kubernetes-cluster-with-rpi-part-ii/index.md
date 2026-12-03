@@ -3,13 +3,11 @@ title: Building a Kubernetes Cluster with Raspberry Pi (Part II)
 summary: Second part of a series where I explain how I built a Kubernetes cluster using Raspberry Pi. In this article I describe which operating system to install on the nodes and how to install Docker on them.
 date: 2020-09-27
 tags:
-  - kubernetes
-  - cluster
-  - raspberry
-  - docker
-  - ubuntu
-  - ansible
-  - cloud-init
+  - Homelab
+  - Kubernetes
+  - Raspberry Pi
+  - Ansible
+  - Docker
 ---
 
 > [!WARNING]

@@ -4,10 +4,9 @@ title: "De la résistance soudée au Homelab : la fin d'une époque et un change
 summary: "Chronique d'une décennie d'apprentissage autour de la vie privée et du self-hosting : du matériel rafistolé d'un QNAP à l'ambition d'un Homelab virtualisé avec Proxmox."
 date: 2025-08-01
 tags:
-  - homelab
-  - QNAP
+  - Homelab
   - Confidentialité
-  - self-hosting
+  - QNAP
   - Proxmox
 ---
 

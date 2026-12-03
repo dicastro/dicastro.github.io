@@ -4,11 +4,10 @@ title: "L'ingénierie derrière mon Custom Repository pour Home Assistant : déc
 summary: "Réflexions techniques et décisions de conception pour créer un dépôt d'applications évolutif, agnostique et efficace sous Home Assistant OS."
 date: 2026-03-15
 tags:
+  - Domotique
   - Home Assistant
   - Docker
-  - CI/CD
-  - DevOps
-  - self-hosting
+  - GitHub Actions
 ---
 
 Après près d'un an passé à construire et à gérer une infrastructure complexe (plusieurs machines virtuelles sur Proxmox, chacune avec son propre démon Docker, Portainer connecté à toutes pour centraliser l'installation des conteneurs et décider sur quelle VM chacun tournait, et de vastes automatisations avec Ansible), on atteint un point de maturité technique où l'on commence à valoriser l'efficacité plutôt que la complexité. Mon retour vers un [Raspberry Pi 5 avec Home Assistant OS et un NAS QNAP]({{< ref "the-cost-of-time-why-i-moved-back-to-qnap" >}}) n'était pas une reddition, mais une optimisation. Cependant, je me suis vite heurté à une limite : les applications disponibles dans les dépôts officiels et communautaires ne couvrent pas toujours mes besoins spécifiques.

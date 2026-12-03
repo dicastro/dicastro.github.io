@@ -3,11 +3,11 @@ title: Building a Kubernetes Cluster with Raspberry Pi (Part IV)
 summary: Fourth part of a series where I explain how I built a Kubernetes cluster using Raspberry Pi. In this article I describe the mechanism I use to measure the cluster's power consumption.
 date: 2020-10-22
 tags:
-  - cluster
-  - raspberry
-  - home assistant
-  - esphome
-  - sonoff
+  - Homelab
+  - Kubernetes
+  - Raspberry Pi
+  - ESPHome
+  - Home Assistant
 ---
 
 > [!WARNING]

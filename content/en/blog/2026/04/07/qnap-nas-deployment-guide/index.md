@@ -4,11 +4,8 @@ title: "Master Guide: Technical Configuration and Data Flow on My QNAP TS-264"
 summary: "Exhaustive documentation of the storage layer, invisible perimeter security and 3-2-1 backup strategy for a persistent infrastructure."
 date: 2026-04-07
 tags:
+  - Homelab
   - QNAP
-  - networking
-  - sysadmin
-  - backup
-  - security
 ---
 
 This document is a detailed guide to the configuration of my new **QNAP TS-264**. After a decade with a TS-251, this transition is not just a hardware change, but an evolution towards a system designed for speed, security and resilience. I'm writing this for "my future self", making sure every technical decision is recorded and understood. Why I went back to QNAP is something I told in [The Cost of Time]({{< ref "the-cost-of-time-why-i-moved-back-to-qnap" >}}).

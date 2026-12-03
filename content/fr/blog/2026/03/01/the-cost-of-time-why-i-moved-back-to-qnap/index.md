@@ -4,11 +4,9 @@ title: "Le coût du temps : pourquoi j'ai décidé de fermer mon Homelab et de r
 summary: "Réflexion technique et personnelle sur le passage d'une infrastructure virtualisée complexe à un système équilibré, fondé sur l'efficacité et la simplicité."
 date: 2026-03-01
 tags:
+  - Homelab
   - QNAP
-  - productivité
   - Home Assistant
-  - self-hosting
-  - homelab
 ---
 
 ## L'« échec » qui fut une réussite technique

@@ -4,12 +4,9 @@ title: Comment j'ai automatisé le pointage dans mon entreprise
 summary: Dans cet article, j'explique le projet que j'ai développé pour automatiser le pointage dans mon entreprise
 date: 2020-01-31
 tags:
-  - timehammer
-  - chatbot
-  - telegram
-  - java
-  - kubernetes
-  - quarkus
+  - Développement logiciel
+  - Java
+  - Quarkus
 ---
 
 ## Contexte

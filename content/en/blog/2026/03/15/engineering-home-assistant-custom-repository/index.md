@@ -4,11 +4,10 @@ title: "The Engineering Behind My Custom Repository for Home Assistant: Decoupli
 summary: "Technical reflections and design decisions for building an updatable, agnostic and efficient app repository on Home Assistant OS."
 date: 2026-03-15
 tags:
+  - Home Automation
   - Home Assistant
   - Docker
-  - CI/CD
-  - DevOps
-  - self-hosting
+  - GitHub Actions
 ---
 
 After nearly a year building and managing a complex infrastructure (several virtual machines on Proxmox, each with its own Docker daemon, Portainer connected to all of them to centralize container installation and decide which VM each one ran on, and extensive automation with Ansible), you reach a point of technical maturity where you start to value efficiency over complexity. My transition back to a [Raspberry Pi 5 with Home Assistant OS and a QNAP NAS]({{< ref "the-cost-of-time-why-i-moved-back-to-qnap" >}}) was not a surrender, but an optimization. However, I soon ran into a limitation: the apps available in the official and community repositories don't always cover my specific needs.

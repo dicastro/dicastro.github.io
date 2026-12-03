@@ -4,11 +4,8 @@ title: "Guide de référence : configuration technique et flux de données sur m
 summary: "Documentation exhaustive sur la couche de stockage, la sécurité périmétrique invisible et la stratégie de sauvegarde 3-2-1 pour une infrastructure persistante."
 date: 2026-04-07
 tags:
+  - Homelab
   - QNAP
-  - réseau
-  - administration système
-  - sauvegarde
-  - sécurité
 ---
 
 Ce document est un guide détaillé de la configuration de mon nouveau **QNAP TS-264**. Après une décennie avec un TS-251, cette transition n'est pas seulement un changement de matériel, mais une évolution vers un système conçu pour la vitesse, la sécurité et la résilience. J'écris ceci pour « mon moi du futur », afin que chaque décision technique soit consignée et comprise. J'ai raconté pourquoi je suis revenu à QNAP dans [Le coût du temps]({{< ref "the-cost-of-time-why-i-moved-back-to-qnap" >}}).

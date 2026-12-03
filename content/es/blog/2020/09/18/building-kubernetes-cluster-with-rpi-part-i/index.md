@@ -4,9 +4,9 @@ title: Monto un cluster Kubernetes con Raspberry Pi (parte I)
 summary: Primera parte de una serie donde explico cómo he montado un cluster de Kubernetes utilizando Raspberry Pi. En esta entrega describo el hardware y la infraestructura física utilizada.
 date: 2020-09-18
 tags:
-  - kubernetes
-  - cluster
-  - raspberry
+  - Homelab
+  - Kubernetes
+  - Raspberry Pi
 ---
 
 > [!WARNING]

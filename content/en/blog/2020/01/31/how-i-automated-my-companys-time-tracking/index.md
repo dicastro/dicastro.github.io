@@ -3,12 +3,9 @@ title: How I automated my company's time tracking
 summary: In this post I explain the project I developed to automate my company's time tracking
 date: 2020-01-31
 tags:
-  - timehammer
-  - chatbot
-  - telegram
-  - java
-  - kubernetes
-  - quarkus
+  - Software Development
+  - Java
+  - Quarkus
 ---
 
 ## Context
