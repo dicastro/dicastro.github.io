@@ -41,7 +41,7 @@ List every `<vault>/content/{blog,projects}/*/spec.md` with its `status` and whe
 ## 3. Review (`es-draft` → `es-approved`)
 
 - The user reviews the Spanish text. Apply small edits yourself, or relaunch `content-writer` for big changes. Record the review decisions in `discussion.md`.
-- **Featured image.** Iterate on `featured-spec.md` with the user until they're happy. The user generates the image externally and places `featured.png` in the page folder.
+- **Featured image.** Use the `visual-designer` skill to iterate on `featured-spec.md` and the image with the user until they're happy. The user generates the image externally and saves it in the item's vault folder.
 - **Approval checklist before setting `es-approved`:**
   - no `[SIN CONFIRMAR]` markers
   - the user has explicitly said it's approved

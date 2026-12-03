@@ -103,6 +103,7 @@ Each work item has a `status` in the front matter of its `spec.md`:
 | `content-pipeline` | skill (interactive) | Driving a piece from inbox to published: spec, tone, discussion, reviews, handing off to subagents, archiving |
 | `career-biographer` | skill (interactive) | Interviewing the user about their career and professional personality, harvesting achievements and evidence from the current job, maintaining facts and stories, reviewing the CV with a recruiter's eye, proposing posts drawn from the user's experience |
 | `application-coach` | skill (interactive) | Per opportunity, inbound (a recruiter's message) or outbound (applying): timeline, fit analysis, cover letter (`.tex`), form answers, STAR prep, study plan, mock interview |
+| `visual-designer` | skill (interactive) | Featured images (description, prompt, review and retouching of generated images) and SVG logos for projects |
 
 Interactive work (anything that needs the user's answers) happens in skills, in the main conversation. Subagents run autonomously and cannot ask the user questions. When they lack information, they stop and return a question list, which the main session asks in chat or appends to the item's `discussion.md`.
 
