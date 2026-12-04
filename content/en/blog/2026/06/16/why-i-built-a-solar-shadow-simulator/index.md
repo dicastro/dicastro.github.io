@@ -3,7 +3,7 @@ slug: wind-solar-panels-shadow-simulator-story
 title: "Why I built a solar panel shadow simulator"
 summary: "The wind kept moving my solar panels and nobody could give me data to reposition them. That's how a browser-based shadow simulator was born."
 date: 2026-06-16
-lastmod: 2026-12-04
+lastmod: 2026-12-05
 draft: false
 tags:
   - Software Development
@@ -51,7 +51,7 @@ The application does everything I had set out to do. It's a static website on Gi
 - Show the points checked on each panel and which ones are in shadow. This helps you understand why the annual estimate comes out odd on a particular day or month
 - Compare several panel layouts
 - Estimate production using the weather of previous years
-- Take optimizers into account, which prevent a shaded panel from limiting the others
+- Take optimizers into account, which let each panel work at its own pace even if others are in the shade
 - Export PDF reports and save backups of the configuration
 
 It also spreads the calculations across the processor's available threads to finish faster. Both how it works and how to configure it are documented, and on the [project page]({{< ref "projects/solar-panel-shadow-simulator" >}}) you'll find the links to try it.
@@ -60,15 +60,15 @@ It also spreads the calculations across the processor's available threads to fin
 
 The new layout uses the same panels, but in three separate rows, closer to the floor, tilted at 9° and with optimizers. According to the simulator, it would produce more or less the same as the current installation, or even a bit more.
 
-In round numbers:
+These are the numbers, with the 2025 weather:
 
 | Layout | Annual production |
 |---|---|
-| Current, actual production in 2025 | 5.5 MWh |
-| Current, according to the simulator | 4.5 MWh |
-| New, according to the simulator | 5.5 MWh |
+| Current, actual production | 5.55 MWh |
+| Current, according to the simulator | 5.52 MWh |
+| New, according to the simulator | 5.60 MWh |
 
-The difference between the first two rows has an explanation: the result is very sensitive to measurements. If I set the current panels a few centimeters higher and farther from the wall in the configuration, the estimate also rises to about 5.5 MWh. In an upcoming post I'll explain the calculation in more detail, with numbers.
+The estimate is very close to the actual production, but it shouldn't be trusted too much, because it depends on the measurements. If I set the current panels 10 cm higher in the configuration, it goes up by 4%. In an upcoming post I'll explain the calculation in more detail, with numbers.
 
 I was willing to lose production, and it turns out I can stay more or less the same. With that result, we decided to make the change. We'll wait until summer is over, though.
 
@@ -102,3 +102,9 @@ When I resumed the conversations after the summer, I decided to also add a batte
 Changing the inverter was a side decision. Huawei's batteries were too expensive, and it worked out better financially to install a DEYE inverter and battery. Besides, it isn't a closed solution like Huawei's: it accepts batteries from other brands. On top of that, the Huawei integration with Home Assistant didn't allow full privacy, and the DEYE one does.
 
 And most importantly: the wind problem is solved. Now we wait a year to see how accurate the production estimates were.
+
+## Correction: December 2026
+
+The first version of this post said that the simulator estimated 4.5 MWh for the old installation, and I blamed the measurements for the difference with the actual production. In fact, the simulator had a bug: it assumed that, without optimizers, the most shaded panel limited all the others in its *string*. The diodes allow the shaded part to be skipped, so the rest keeps producing almost normally.
+
+It's now fixed, and the figures in this post are the new ones. The conclusion doesn't change: the new layout would produce more or less the same as the old one.

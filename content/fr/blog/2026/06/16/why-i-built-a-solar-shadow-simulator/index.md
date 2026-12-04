@@ -3,7 +3,7 @@ slug: vent-panneaux-solaires-simulateur-ombres-histoire
 title: "Pourquoi j’ai développé un simulateur d’ombres pour panneaux solaires"
 summary: "Le vent déplaçait mes panneaux solaires et personne ne pouvait me donner de données pour les repositionner. C’est ainsi qu’est né un simulateur d’ombres qui fonctionne dans le navigateur."
 date: 2026-06-16
-lastmod: 2026-12-04
+lastmod: 2026-12-05
 draft: false
 tags:
   - Développement logiciel
@@ -51,7 +51,7 @@ L’application remplit tous les objectifs que je m’étais fixés. C’est un 
 - Afficher les points vérifiés sur chaque panneau et ceux qui sont à l’ombre. Cela permet de comprendre pourquoi l’estimation annuelle donne un résultat étrange un jour ou un mois donné
 - Comparer plusieurs dispositions de panneaux
 - Estimer la production avec la météo des années précédentes
-- Prendre en compte les optimiseurs, qui évitent qu’un panneau à l’ombre limite les autres
+- Prendre en compte les optimiseurs, qui permettent à chaque panneau de travailler à son rythme même si d’autres sont à l’ombre
 - Exporter des rapports PDF et sauvegarder des copies de la configuration
 
 Il répartit aussi les calculs entre les threads disponibles du processeur pour aller plus vite. Le fonctionnement comme la configuration sont documentés, et sur la [page du projet]({{< ref "projects/solar-panel-shadow-simulator" >}}) tu trouveras les liens pour l’essayer.
@@ -60,15 +60,15 @@ Il répartit aussi les calculs entre les threads disponibles du processeur pour 
 
 La nouvelle disposition utilise les mêmes panneaux, mais en trois rangées séparées, plus près du sol, avec 9° d’inclinaison et avec des optimiseurs. D’après le simulateur, elle produirait à peu près autant que l’installation actuelle, voire un peu plus.
 
-En chiffres ronds :
+Voici les chiffres, avec la météo de 2025 :
 
 | Disposition | Production annuelle |
 |---|---|
-| Actuelle, production réelle en 2025 | 5,5 MWh |
-| Actuelle, selon le simulateur | 4,5 MWh |
-| Nouvelle, selon le simulateur | 5,5 MWh |
+| Actuelle, production réelle | 5,55 MWh |
+| Actuelle, selon le simulateur | 5,52 MWh |
+| Nouvelle, selon le simulateur | 5,60 MWh |
 
-L’écart entre les deux premières lignes s’explique : le résultat est très sensible aux dimensions. Si, dans la configuration, je place les panneaux actuels quelques centimètres plus haut et plus loin du mur, l’estimation monte elle aussi jusqu’à environ 5,5 MWh. Dans un prochain article, j’expliquerai le calcul plus en détail, chiffres à l’appui.
+L’estimation est très proche de la production réelle, mais il ne faut pas trop s’y fier, car elle dépend des dimensions. Si, dans la configuration, je place les panneaux actuels 10 cm plus haut, elle augmente de 4 %. Dans un prochain article, j’expliquerai le calcul plus en détail, chiffres à l’appui.
 
 J’étais prêt à perdre de la production, et il se trouve que je peux rester à peu près au même niveau. Avec ce résultat, nous avons décidé de faire le changement. Mais nous attendrons la fin de l’été.
 
@@ -102,3 +102,9 @@ Quand j’ai repris les discussions après l’été, j’ai décidé d’ajoute
 Changer l’onduleur a été une décision collatérale. Les batteries Huawei étaient trop chères, et il était plus avantageux financièrement d’installer un onduleur et une batterie DEYE. En plus, ce n’est pas une solution fermée comme celle de Huawei : elle accepte des batteries d’autres marques. Par ailleurs, l’intégration de Huawei avec Home Assistant ne permettait pas une confidentialité totale, alors que celle de DEYE le permet.
 
 Et le plus important : le problème du vent est résolu. Il ne reste plus qu’à attendre un an pour voir à quel point les estimations de production étaient précises.
+
+## Correction : décembre 2026
+
+La première version de cet article indiquait que le simulateur estimait 4,5 MWh pour l’ancienne installation, et j’attribuais l’écart avec la production réelle aux dimensions. En réalité, le simulateur avait une erreur : il supposait que, sans optimiseurs, le panneau le plus ombragé limitait tous ceux de son *string*. Les diodes permettent de contourner la partie à l’ombre, si bien que le reste continue de produire presque normalement.
+
+C’est corrigé, et les chiffres de cet article sont les nouveaux. La conclusion ne change pas : la nouvelle disposition produirait à peu près autant que l’ancienne.

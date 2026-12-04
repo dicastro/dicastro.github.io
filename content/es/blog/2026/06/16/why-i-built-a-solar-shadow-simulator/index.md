@@ -3,7 +3,7 @@ slug: placas-solares-viento-simulador-sombras
 title: "Por qué desarrollé un simulador de sombras de paneles solares"
 summary: "El viento movía mis placas solares y nadie me daba datos para recolocarlas. Así nació un simulador de sombras que funciona en el navegador."
 date: 2026-06-16
-lastmod: 2026-12-04
+lastmod: 2026-12-05
 draft: false
 tags:
   - Desarrollo de software
@@ -51,7 +51,7 @@ La aplicación cumple todo lo que me había propuesto. Es una web estática en G
 - Mostrar los puntos que se comprueban en cada panel y cuáles están en sombra. Así se puede entender por qué la estimación anual da algo raro en un día o un mes
 - Comparar varias disposiciones de paneles
 - Estimar la producción con la meteorología de años anteriores
-- Tener en cuenta los optimizadores, que evitan que un panel en sombra limite a los demás
+- Tener en cuenta los optimizadores, que permiten a cada panel trabajar a su ritmo aunque otros estén en sombra
 - Exportar informes en PDF y guardar copias de seguridad de la configuración
 
 También reparte los cálculos entre los hilos disponibles del procesador para tardar menos. Tanto el funcionamiento como la configuración están documentados, y en la [página del proyecto]({{< ref "projects/solar-panel-shadow-simulator" >}}) tienes los enlaces para probarla.
@@ -60,15 +60,15 @@ También reparte los cálculos entre los hilos disponibles del procesador para t
 
 La disposición nueva usa los mismos paneles, pero en tres filas separadas, más cerca del suelo, con 9° de inclinación y con optimizadores. Según el simulador, produciría más o menos lo mismo que la instalación actual, o incluso un poco más.
 
-En números redondos:
+Estos son los números, con la meteorología de 2025:
 
 | Disposición | Producción anual |
 |---|---|
-| Actual, producción real en 2025 | 5,5 MWh |
-| Actual, según el simulador | 4,5 MWh |
-| Nueva, según el simulador | 5,5 MWh |
+| Actual, producción real | 5,55 MWh |
+| Actual, según el simulador | 5,52 MWh |
+| Nueva, según el simulador | 5,60 MWh |
 
-La diferencia entre las dos primeras filas tiene su explicación: el resultado es muy sensible a las medidas. Si en la configuración pongo los paneles actuales unos centímetros más altos y más lejos del muro, la estimación también sube hasta unos 5,5 MWh. En un próximo post explicaré el cálculo con más detalle y con números.
+La estimación se acerca mucho a la producción real, pero no conviene fiarse demasiado, porque depende de las medidas. Si en la configuración pongo los paneles actuales 10 cm más altos, sube un 4 %. En un próximo post explicaré el cálculo con más detalle y con números.
 
 Yo estaba dispuesto a perder producción y resulta que puedo quedarme más o menos igual. Con ese resultado, hemos decidido hacer el cambio. Eso sí, esperaremos a que pase el verano.
 
@@ -102,3 +102,9 @@ Cuando retomé las conversaciones después del verano, decidí añadir también 
 Cambiar el inversor fue una decisión colateral. Las baterías de Huawei eran demasiado caras, y salía mejor económicamente poner un inversor y una batería DEYE. Además, no es una solución cerrada como la de Huawei: admite baterías de otras marcas. Por otro lado, la integración de Huawei con Home Assistant no permitía una privacidad total, y la del DEYE sí.
 
 Y lo más importante: el problema del viento está resuelto. Ahora toca esperar un año para ver cuán precisas eran las estimaciones de producción.
+
+## Corrección: diciembre de 2026
+
+La primera versión de este post decía que el simulador estimaba 4,5 MWh para la instalación antigua, y yo achacaba la diferencia con la producción real a las medidas. En realidad, el simulador tenía un error: suponía que, sin optimizadores, el panel con más sombra limitaba a todos los de su *string*. Los diodos permiten saltarse la parte en sombra, así que el resto sigue produciendo casi con normalidad.
+
+Ya está corregido, y las cifras de este post son las nuevas. La conclusión no cambia: la disposición nueva produciría más o menos lo mismo que la antigua.

@@ -3,7 +3,7 @@ slug: simulador-sombras-paneles-solares
 title: Simulador de sombras de paneles solares
 summary: Herramienta web 3D para analizar el impacto de las sombras en instalaciones fotovoltaicas de azotea y estimar su producción anual
 date: 2026-06-16
-lastmod: 2026-12-04
+lastmod: 2026-12-05
 draft: false
 tags:
   - Desarrollo de software
@@ -17,7 +17,7 @@ El simulador de sombras de paneles solares es una herramienta web 3D que analiza
 
 - Comparar orientaciones o distribuciones de paneles antes de instalarlos
 - Estimar el efecto de chimeneas, depósitos de agua, estructuras vecinas u otros paneles
-- Decidir si compensa instalar optimizadores, dispositivos que ajustan el punto de trabajo de cada panel para que uno sombreado no limite a los demás
+- Decidir si compensa instalar optimizadores, dispositivos que permiten a cada panel trabajar en su mejor punto aunque otros estén en sombra
 - Documentar una estimación de producción anual
 
 ## Qué permite hacer
@@ -28,7 +28,7 @@ A partir de esa configuración, el simulador permite:
 
 - **Ver la instalación en 3D**, con la posición del sol para cualquier fecha y hora
 - **Detectar las sombras** en cada zona de los paneles, incluidas las que proyectan otros paneles
-- **Estimar la potencia instantánea**, teniendo en cuenta diodos de bypass, *strings* y optimizadores
+- **Estimar la potencia instantánea**, teniendo en cuenta diodos de bypass, *strings*, inversor y optimizadores
 - **Simular un año completo** para varias configuraciones, opcionalmente con datos meteorológicos históricos reales de [Open-Meteo](https://open-meteo.com)
 - **Comparar configuraciones** con gráficos de totales anuales, distribución mensual, curvas diarias y mapas de sombra por panel
 - **Generar informes PDF**
@@ -43,7 +43,7 @@ La aplicación se publica como sitio estático en GitHub Pages y funciona ínteg
 
 Está desarrollada con React, TypeScript, Three.js y Vite. Las sombras se detectan mediante trazado de rayos (*raycasting*), acelerado con una estructura BVH, y la simulación anual se reparte en paralelo entre los núcleos del procesador con Web Workers.
 
-Las guías de [configuración](/solar-panel-shadow-simulator/docs/configuration-guide.es.html), [vista 3D](/solar-panel-shadow-simulator/docs/render-guide.es.html) y [simulación](/solar-panel-shadow-simulator/docs/simulation-guide.es.html) explican el uso de la herramienta.
+Las guías de [configuración](/solar-panel-shadow-simulator/docs/configuration-guide.es.html), [vista 3D](/solar-panel-shadow-simulator/docs/render-guide.es.html) y [simulación](/solar-panel-shadow-simulator/docs/simulation-guide.es.html) explican el uso de la herramienta, y la [guía de conceptos](/solar-panel-shadow-simulator/docs/concepts-guide.es.html), cómo produce una instalación solar y cómo le afecta la sombra.
 
 {{< button url="/solar-panel-shadow-simulator" new_tab="true" size="lg" align="center" icon="hero/sparkles" >}}Abrir el simulador{{< /button >}}
 
