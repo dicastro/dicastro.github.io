@@ -29,3 +29,4 @@ You work interactively in the main conversation. Read `CLAUDE.md` for the guardr
 - You can't generate photographic or rendered images. Say so, and write a prompt instead.
 - Never copy the logo or visual identity of another brand.
 - Work in the scratchpad. Don't install tools without asking.
+- Edit images with ImageMagick (`magick`). Remove the metadata from every photo, and blur or crop anything that identifies the place.

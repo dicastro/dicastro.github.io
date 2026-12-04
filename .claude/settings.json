@@ -23,7 +23,8 @@
       "Bash(npm run build:*)",
       "Bash(npm outdated:*)",
       "Bash(hugo version:*)",
-      "Bash(hugo mod graph:*)"
+      "Bash(hugo mod graph:*)",
+      "Bash(magick:*)"
     ],
     "deny": [
       "Bash(git commit:*)",
