@@ -3,6 +3,7 @@ slug: solar-panel-shadow-simulator
 title: Solar panel shadow simulator
 summary: 3D web tool to analyze the impact of shadows on rooftop photovoltaic installations and estimate their annual production
 date: 2026-06-16
+lastmod: 2026-12-04
 draft: false
 tags:
   - Software Development
@@ -10,7 +11,7 @@ tags:
   - Three.js
 ---
 
-The solar panel shadow simulator is a 3D web tool that analyzes how shadows affect a rooftop photovoltaic installation and estimates its annual production. It is aimed at both homeowners and solar installers, and its interface is available in Spanish and English.
+The solar panel shadow simulator is a 3D web tool that analyzes how shadows affect a rooftop photovoltaic installation and estimates its annual production. It is aimed at both homeowners and solar installers, and its interface is available in Spanish and English. The reason for its development is explained in [this blog post]({{< ref "blog/2026/06/16/why-i-built-a-solar-shadow-simulator" >}}).
 
 ## Use cases
 

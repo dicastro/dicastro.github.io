@@ -3,6 +3,7 @@ slug: simulador-sombras-paneles-solares
 title: Simulador de sombras de paneles solares
 summary: Herramienta web 3D para analizar el impacto de las sombras en instalaciones fotovoltaicas de azotea y estimar su producción anual
 date: 2026-06-16
+lastmod: 2026-12-04
 draft: false
 tags:
   - Desarrollo de software
@@ -10,7 +11,7 @@ tags:
   - Three.js
 ---
 
-El simulador de sombras de paneles solares es una herramienta web 3D que analiza cómo afectan las sombras a una instalación fotovoltaica de azotea y estima su producción anual. Está dirigida tanto a propietarios de viviendas como a instaladores solares, y su interfaz está disponible en español e inglés.
+El simulador de sombras de paneles solares es una herramienta web 3D que analiza cómo afectan las sombras a una instalación fotovoltaica de azotea y estima su producción anual. Está dirigida tanto a propietarios de viviendas como a instaladores solares, y su interfaz está disponible en español e inglés. El motivo de su desarrollo se explica en [este artículo del blog]({{< ref "blog/2026/06/16/why-i-built-a-solar-shadow-simulator" >}}).
 
 ## Casos de uso
 

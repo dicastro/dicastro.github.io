@@ -68,7 +68,7 @@ sitemap:
 content:
   frontmatter:
     lastmod:
-      - :git
       - lastmod
       - date
+      - :git
       - :fileModTime

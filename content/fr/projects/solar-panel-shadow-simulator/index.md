@@ -3,6 +3,7 @@ slug: simulateur-ombres-panneaux-solaires
 title: Simulateur d’ombres de panneaux solaires
 summary: Outil web 3D pour analyser l’impact des ombres sur les installations photovoltaïques en toiture-terrasse et estimer leur production annuelle
 date: 2026-06-16
+lastmod: 2026-12-04
 draft: false
 tags:
   - Développement logiciel
@@ -10,7 +11,7 @@ tags:
   - Three.js
 ---
 
-Le simulateur d’ombres de panneaux solaires est un outil web 3D qui analyse l’effet des ombres sur une installation photovoltaïque en toiture-terrasse et estime sa production annuelle. Il s’adresse aussi bien aux propriétaires de logements qu’aux installateurs solaires, et son interface est disponible en espagnol et en anglais.
+Le simulateur d’ombres de panneaux solaires est un outil web 3D qui analyse l’effet des ombres sur une installation photovoltaïque en toiture-terrasse et estime sa production annuelle. Il s’adresse aussi bien aux propriétaires de logements qu’aux installateurs solaires, et son interface est disponible en espagnol et en anglais. Les raisons de son développement sont expliquées dans [cet article de blog]({{< ref "blog/2026/06/16/why-i-built-a-solar-shadow-simulator" >}}).
 
 ## Cas d’usage
 
